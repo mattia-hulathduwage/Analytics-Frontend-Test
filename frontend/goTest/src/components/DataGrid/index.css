@@ -1,0 +1,56 @@
+/* src/components/DataGrid/AgGridTable.css */
+
+/* 1. Header Text Handling */
+.ag-theme-alpine-dark .ag-header-row .ag-header-cell {
+  text-overflow: clip;
+  overflow: visible;
+  white-space: normal;
+}
+
+.custom-header {
+  display: inline;
+}
+
+/* 2. Header Alignment Utilities */
+/* You must add headerClass: 'right-align-cell-header' to your colDefs to use this */
+.right-align-cell-header .ag-header-cell-comp-wrapper,
+.right-align-cell-header .ag-header-cell-label {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-direction: row-reverse !important; /* Often needed for right-align consistency */
+}
+
+.left-align-cell-header {
+  padding-left: 8px;
+}
+
+/* 3. Row Cell Alignment */
+.ag-theme-alpine-dark .ag-row .ag-cell {
+  display: flex;
+  align-items: center; /* Vertically centers text in rows */
+}
+
+/* 4. Spinner & Borders */
+.qi-grid .qi-spinner {
+  position: absolute !important;
+  left: 0;
+  top: 0;
+}
+
+.grid-bottom-border-remove {
+  border-bottom: none !important;
+}
+
+/* 5. Custom Scrollbar (Optional - nice for Dark Mode) */
+.ag-body-viewport::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.ag-body-viewport::-webkit-scrollbar-thumb {
+  background-color: #3f3f46;
+  border-radius: 5px;
+}
+.ag-body-viewport::-webkit-scrollbar-track {
+  background-color: #18181b;
+}
